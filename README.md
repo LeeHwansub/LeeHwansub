@@ -64,6 +64,32 @@
 
 ##  주요 프로젝트
 
+
+### 🪄 Motion Sound (모션 기반 사운드 생성 플랫폼) <a href="https://github.com/LeeHwansub/MotionSound.git"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" align="right" /></a>
+
+**기간**: 2025.11 ~ 2025.12  
+**역할**: 실시간 모션 인식 파이프라인 설계 및 프론트·백엔드 통합 개발
+
+**주요 기능**
+- MediaPipe 기반 제스처 인식 및 사운드 변환
+- Canvas 기반 실시간 모션 시각화
+- Web Audio API 기반 사운드 생성 및 동기화
+- 결과 저장 및 커뮤니티 공유 기능
+
+**기술 스택**
+- Frontend: Next.js (Pages Router), React, TypeScript, MediaPipe, Canvas API, Web Audio API  
+- Backend: NestJS, Mongoose, JWT  
+- Database: MongoDB, MySQL  
+- Infra: Docker  
+
+**주요 성과**
+- MediaPipe 기반 **실시간 모션 → 사운드 변환 시스템 구현**
+- AudioBuffer 캐싱을 통한 **지연 없는 사운드 처리**
+- SSR 환경에서 MediaPipe 충돌 해결로 **안정적인 렌더링 구조 확보**
+- 모션 데이터 최적화를 통한 **성능 및 데이터 처리 안정성 개선**
+
+---
+
 ### 🐾 MeongTory (펫케어 서비스 플랫폼) <a href="https://github.com/GANGNAM4/meongtory.git"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" align="right" /></a>
 
 **기간**: 2025.07 ~ 2025.09  
