@@ -64,6 +64,33 @@
 
 ##  주요 프로젝트
 
+### 💍 Memory Wedding (모바일 청첩장 · AI 웨딩 앨범) <a href="https://github.com/LeeHwansub/Memory-Wedding"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" align="right" /></a>
+
+**기간**: 2026.07 ~ 2026. 08 
+**역할**: 전체 아키텍처 설계 및 프론트·백엔드 · AI 파이프라인 개발
+
+**주요 기능**
+- 모바일 청첩장 (템플릿, 인사말, 갤러리, 방명록, 카카오맵, 축의금 계좌)
+- 하객 사진·영상 업로드 및 Google Drive 동기화
+- Gemini 기반 장면 분류 · Best Shot · 유사 사진 제외
+- FFmpeg 하이라이트 영상 (스타일·길이·자막·BGM) 비동기 생성
+- 프로젝트 공용 BGM 업로드 · 청첩장 소개글 AI 추천
+
+**기술 스택**
+- Frontend: Next.js 15, React, TypeScript, Tailwind CSS
+- Backend: Spring Boot 3.4, Java 21, Spring Security, JPA
+- Database: MySQL
+- AI / Media: Google Gemini (`gemini-2.5-flash`), FFmpeg
+- Infra: Docker Compose, Google Drive API, Object Storage
+
+**주요 성과**
+- 하객 참여형 업로드 + Drive 아카이빙으로 **웨딩 데이 미디어 파이프라인 구축**
+- Vision 장면 분류·Best Shot·하이라이트까지 **엔드투엔드 AI 영상 생성 흐름 구현**
+- `@Async` Job·폴링 진행률로 **장시간 AI 작업 UX 안정화**
+- 프로젝트 공용 BGM·소개글 추천으로 **청첩장·하이라이트 경험 통합**
+
+---
+
 
 ### 🪄 Motion Sound (모션 기반 사운드 생성 플랫폼) <a href="https://github.com/LeeHwansub/MotionSound.git"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" align="right" /></a>
 
